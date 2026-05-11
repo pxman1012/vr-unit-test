@@ -1,5 +1,5 @@
 import React from 'react'
-import Badge from './components/badge/Badge'
+import Badge from './components/(Render & Props (Cơ bản nhất))/badge/Badge'
 
 const App = () => {
     return (

@@ -1,7 +1,6 @@
 // Badge.test.jsx
 import { render, screen } from '@testing-library/react'
 import Badge from "./Badge"
-import { expect } from 'vitest'
 
 test('render Badge not error', () => {
     render(<Badge type="success" label="Success" />)
